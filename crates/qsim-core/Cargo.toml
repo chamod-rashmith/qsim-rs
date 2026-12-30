@@ -1,0 +1,19 @@
+[package]
+name = "qsim-core"
+description = "Core quantum mechanics abstractions (Hilbert spaces, units, states, operators, and observables) for QSim-RS"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[dependencies]
+# Note: qsim-core intentionally does NOT depend on `faer`.
+qsim-math.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

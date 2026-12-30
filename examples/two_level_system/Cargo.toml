@@ -1,0 +1,16 @@
+[package]
+name = "two_level_system"
+description = "Resonant and detuned Rabi oscillation example for QSim-RS"
+publish = false
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[dependencies]
+qsim.workspace = true
+
+[lints]
+workspace = true

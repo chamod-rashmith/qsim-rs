@@ -1,0 +1,48 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/qsim-math",
+    "crates/qsim-core",
+    "crates/qsim-operators",
+    "crates/qsim-systems",
+    "crates/qsim-solvers",
+    "crates/qsim",
+    "integration-tests",
+    "benchmarks",
+    "examples/spin_half",
+    "examples/two_level_system",
+    "examples/harmonic_oscillator",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "MIT OR Apache-2.0"
+# Provisional repository URL — update once the remote repository is published.
+repository = "https://github.com/qsim-rs/qsim-rs"
+authors = ["QSim-RS Contributors"]
+keywords = ["quantum", "physics", "simulation", "scientific-computing"]
+categories = ["science", "simulation"]
+
+[workspace.dependencies]
+faer = { version = "0.24.4", default-features = false, features = ["std", "linalg"] }
+num-complex = "0.4.6"
+thiserror = "2.0"
+criterion = { version = "0.7.0", default-features = false, features = ["cargo_bench_support"] }
+proptest = { version = "=1.7.0", default-features = false, features = ["std"] }
+qsim-math = { path = "crates/qsim-math" }
+qsim-core = { path = "crates/qsim-core" }
+qsim-operators = { path = "crates/qsim-operators" }
+qsim-systems = { path = "crates/qsim-systems" }
+qsim-solvers = { path = "crates/qsim-solvers" }
+qsim = { path = "crates/qsim" }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_docs = "deny"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+module_name_repetitions = "allow"

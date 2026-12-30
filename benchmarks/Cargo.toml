@@ -1,0 +1,22 @@
+[package]
+name = "qsim-benchmarks"
+description = "Reproducible Criterion performance benchmarks for QSim-RS"
+publish = false
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[dev-dependencies]
+qsim.workspace = true
+# Minimal cargo_bench_support feature keeps compile times small and MSRV at 1.80.
+criterion.workspace = true
+
+[[bench]]
+name = "quantum_evolution"
+harness = false
+
+[lints]
+workspace = true

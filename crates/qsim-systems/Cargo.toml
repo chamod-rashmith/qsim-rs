@@ -1,0 +1,21 @@
+[package]
+name = "qsim-systems"
+description = "Reference finite-dimensional physical quantum systems (SpinHalf, TwoLevelSystem, HarmonicOscillator, ParticleInBox) for QSim-RS"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[dependencies]
+# Note: qsim-systems intentionally does NOT depend on `faer`.
+qsim-core.workspace = true
+qsim-math.workspace = true
+qsim-operators.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

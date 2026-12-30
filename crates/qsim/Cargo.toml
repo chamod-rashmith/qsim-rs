@@ -1,0 +1,22 @@
+[package]
+name = "qsim"
+description = "Extensible, mathematically rigorous quantum simulation framework in Rust"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[dependencies]
+# Note: qsim intentionally does NOT depend on `faer` directly.
+qsim-math.workspace = true
+qsim-core.workspace = true
+qsim-operators.workspace = true
+qsim-systems.workspace = true
+qsim-solvers.workspace = true
+
+[lints]
+workspace = true

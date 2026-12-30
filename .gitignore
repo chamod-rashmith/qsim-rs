@@ -1,0 +1,22 @@
+# Build artifacts
+/target/
+**/*.rs.bk
+*.pdb
+
+# Cargo.lock is intentionally tracked to ensure reproducible numerical builds.
+
+# Test / benchmark outputs
+/criterion/
+*.profraw
+*.profdata
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS metadata
+.DS_Store
+Thumbs.db

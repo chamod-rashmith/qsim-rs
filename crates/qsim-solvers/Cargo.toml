@@ -1,0 +1,26 @@
+[package]
+name = "qsim-solvers"
+description = "Time-evolution solver interfaces, spectral matrix exponentials, time grids, and conservation diagnostics for QSim-RS"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[dependencies]
+# Note: qsim-solvers intentionally does NOT depend on `faer`.
+qsim-core.workspace = true
+qsim-math.workspace = true
+qsim-operators.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+# Acyclic dev-dependency enabling analytical time-evolution tests against all
+# four reference physical systems in `qsim-systems`.
+qsim-systems.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,20 @@
+[package]
+name = "qsim-operators"
+description = "Pauli, spin, projection, tensor-product embedding, operator algebra, and Hamiltonian primitives for QSim-RS"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[dependencies]
+# Note: qsim-operators intentionally does NOT depend on `faer`.
+qsim-core.workspace = true
+qsim-math.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

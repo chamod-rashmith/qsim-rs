@@ -1,0 +1,16 @@
+[package]
+name = "spin_half"
+description = "Spin-1/2 Larmor precession and Proposal §8.2 quick-start example for QSim-RS"
+publish = false
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[dependencies]
+qsim.workspace = true
+
+[lints]
+workspace = true

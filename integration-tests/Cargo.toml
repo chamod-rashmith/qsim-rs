@@ -1,0 +1,21 @@
+[package]
+name = "qsim-integration-tests"
+description = "Analytical validation, seeded property-based, and regression test suite for QSim-RS"
+publish = false
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[dependencies]
+qsim.workspace = true
+
+[dev-dependencies]
+# Pinned to 1.7.0 (MSRV 1.66) with minimal `std` feature for deterministic
+# seeded property-based testing inside the workspace MSRV 1.85.
+proptest.workspace = true
+
+[lints]
+workspace = true
