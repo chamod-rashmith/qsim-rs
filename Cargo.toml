@@ -19,8 +19,7 @@ version = "0.1.0"
 edition = "2024"
 rust-version = "1.85"
 license = "MIT OR Apache-2.0"
-# Provisional repository URL — update once the remote repository is published.
-repository = "https://github.com/qsim-rs/qsim-rs"
+repository = "https://github.com/chamod-rashmith/qsim-rs"
 authors = ["QSim-RS Contributors"]
 keywords = ["quantum", "physics", "simulation", "scientific-computing"]
 categories = ["science", "simulation"]

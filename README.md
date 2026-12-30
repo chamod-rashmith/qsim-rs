@@ -182,12 +182,13 @@ Baseline Criterion timings (Linux `x86_64`, release profile, 10-sample smoke run
 
 ## Documentation
 
+- [Codebase Reference & Crate Guide](docs/architecture/codebase-reference.md)
+- [Architecture & Technical Design](docs/architecture/technical-design.md)
+- [Dependency Evaluation & Workspace Policy](docs/architecture/dependency-evaluation.md)
+- [Mathematical Foundations & Conventions](docs/mathematical-foundations/conventions.md)
+- [Numerical Methods & Spectral Evolution](docs/numerical-methods/spectral-evolution.md)
 - [Getting Started Tutorial](docs/tutorials/getting-started.md)
-- [Mathematical Conventions](docs/mathematical-foundations/conventions.md)
-- [Spectral Time Evolution](docs/numerical-methods/spectral-evolution.md)
-- [Technical Design Document](docs/architecture/technical-design.md)
-- [Dependency Evaluation](docs/architecture/dependency-evaluation.md)
-- [Testing, Benchmarking & Release Guide](docs/development/testing-and-release.md)
+- [Testing, Contributor Extensions & Release Guide](docs/development/testing-and-release.md)
 - [Roadmap](ROADMAP.md) | [Changelog](CHANGELOG.md) | [Contributing](CONTRIBUTING.md)
 
 ---
